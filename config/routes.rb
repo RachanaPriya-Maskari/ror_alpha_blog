@@ -13,4 +13,5 @@ Rails.application.routes.draw do
   # root "posts#index"
   root 'blogpage#home'
   get 'about', to:'blogpage#about'
+  resources :articles, only: [:show, :index]
 end
